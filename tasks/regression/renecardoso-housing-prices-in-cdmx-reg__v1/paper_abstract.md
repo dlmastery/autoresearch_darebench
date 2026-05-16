@@ -1,0 +1,3 @@
+# Abstract — autoresearch on renecardoso_housing-prices-in-cdmx_reg (Regression-IF)
+
+DARE-bench regression on regression; eval-only hill climb with arXiv-cited reasoning.

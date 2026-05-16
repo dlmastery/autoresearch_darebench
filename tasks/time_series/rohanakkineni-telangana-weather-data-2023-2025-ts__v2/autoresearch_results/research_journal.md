@@ -1,0 +1,3 @@
+# Research Journal — rohanakkineni_telangana-weather-data-2023-2025_ts (TimeSeries-CF)
+
+_(populated by framework/hill_climb.py)_

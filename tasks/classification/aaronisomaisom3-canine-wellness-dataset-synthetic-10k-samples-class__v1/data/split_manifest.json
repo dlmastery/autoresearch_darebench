@@ -1,0 +1,17 @@
+{
+  "task_slug": "aaronisomaisom3-canine-wellness-dataset-synthetic-10k-samples-class__v1",
+  "n_eval_train": 600,
+  "n_eval_val": 200,
+  "n_eval_test": 200,
+  "n_features": 32,
+  "hashes": {
+    "X_train": "fbd8e0ae102222d9",
+    "y_train": "e31288ad0e7a5b8a",
+    "X_val": "80f67a96014b1ad4",
+    "y_val": "91b6f67c9cfa1472",
+    "X_test": "4aa468d2f14c1eae",
+    "y_test": "3e3ef39ac3279f79"
+  },
+  "generated_at": "2026-05-16 04:39:35",
+  "warning": "eval_test slice is FROZEN \u2014 only framework/final_report.py may read it. forbidden_paths in task_config.json should include this path for every hill-climb context."
+}

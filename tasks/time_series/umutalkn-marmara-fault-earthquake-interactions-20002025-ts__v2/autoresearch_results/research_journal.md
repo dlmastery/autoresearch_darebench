@@ -1,0 +1,3 @@
+# Research Journal — umutalkn_marmara-fault-earthquake-interactions-20002025_ts (TimeSeries-CF)
+
+_(populated by framework/hill_climb.py)_

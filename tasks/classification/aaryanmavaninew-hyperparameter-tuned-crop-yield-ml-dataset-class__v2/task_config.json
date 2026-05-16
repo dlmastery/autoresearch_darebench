@@ -1,0 +1,66 @@
+{
+  "name": "aaryanmavaninew_hyperparameter-tuned-crop-yield-ml-dataset_class (Classification-MM)",
+  "slug": "aaryanmavaninew-hyperparameter-tuned-crop-yield-ml-dataset-class__v2",
+  "category": "classification",
+  "problem_type": "classification_multiclass",
+  "task_type": "classification",
+  "metric": "macro_f1",
+  "grader_type": "row_metric",
+  "iterations_per_backbone": 25,
+  "backbones": [
+    "xgboost",
+    "lightgbm",
+    "mlp",
+    "ft_transformer"
+  ],
+  "forbidden_paths": [
+    "verify/all_metadata.json",
+    "verify/ground_truth",
+    "verify/simulated_pred_local",
+    "val_v1",
+    "val_v2"
+  ],
+  "dare_baseline": null,
+  "recon_record": {
+    "id": "aaryanmavaninew-hyperparameter-tuned-crop-yield-ml-dataset-class__v2",
+    "name": "aaryanmavaninew_hyperparameter-tuned-crop-yield-ml-dataset_class (Classification-MM)",
+    "category": "classification",
+    "task_type": "classification",
+    "variant": "v2",
+    "variant_tag": "Classification-MM",
+    "folder": "aaryanmavaninew_hyperparameter-tuned-crop-yield-ml-dataset_class",
+    "question_version": "v2",
+    "metric": "macro_f1",
+    "input_files": [
+      "train_v2.sqlite",
+      "val_v2.sqlite",
+      "metadata.txt"
+    ],
+    "expected_output": "prediction.csv (columns: row_id (or non-target IDs for ts-v2) + target column(s) from verify/all_metadata.json:question.target)",
+    "available_tools": [
+      "python_executor"
+    ],
+    "instruction_preview": "Please complete the task as described below without asking any follow-up questions or requesting additional information. Your task is to achieve good performance while balancing training time and accuracy in the sandbox. You are provided with a processed dataset, along with a met\u2026",
+    "instruction_full_field": "question_v2",
+    "instruction_source": "https://github.com/Snowflake-Labs/dare-bench/blob/main/data/eval/question_list.json",
+    "source_url": "https://github.com/Snowflake-Labs/dare-bench/tree/main/data/eval/databases/aaryanmavaninew_hyperparameter-tuned-crop-yield-ml-dataset_class",
+    "verify_url_dir": "https://github.com/Snowflake-Labs/dare-bench/tree/main/data/eval/databases/aaryanmavaninew_hyperparameter-tuned-crop-yield-ml-dataset_class/verify",
+    "source_url_dir": "https://github.com/Snowflake-Labs/dare-bench/tree/main/data/eval/databases/aaryanmavaninew_hyperparameter-tuned-crop-yield-ml-dataset_class/source",
+    "forbidden": [
+      "data/eval/databases/aaryanmavaninew_hyperparameter-tuned-crop-yield-ml-dataset_class/verify/all_metadata.json",
+      "data/eval/databases/aaryanmavaninew_hyperparameter-tuned-crop-yield-ml-dataset_class/verify/ground_truth.csv",
+      "data/eval/databases/aaryanmavaninew_hyperparameter-tuned-crop-yield-ml-dataset_class/verify/ground_truth_v1.csv",
+      "data/eval/databases/aaryanmavaninew_hyperparameter-tuned-crop-yield-ml-dataset_class/verify/ground_truth_v2.csv",
+      "data/eval/databases/aaryanmavaninew_hyperparameter-tuned-crop-yield-ml-dataset_class/verify/simulated_pred_local.csv",
+      "huggingface.co/datasets/Snowflake/dare-bench (training split)"
+    ],
+    "n_train_rows": null,
+    "n_val_rows": null,
+    "n_eval_rows": null,
+    "usability_rating": 1.0,
+    "last_updated": "2025-07-15T19:18:30.000Z",
+    "contain_multiple_files": false,
+    "notes": "Benchmark-eval task. Hill-climb on a held-out inner split of val_v2; the verify/* files are the FROZEN test surface \u2014 read ONCE, in framework/final_report.py only.",
+    "slug": "aaryanmavaninew-hyperparameter-tuned-crop-yield-ml-dataset-class__v2"
+  }
+}

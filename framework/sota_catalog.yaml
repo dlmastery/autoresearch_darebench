@@ -1,0 +1,441 @@
+# DARE-Bench SOTA backbone catalog
+#
+# Per-category recipes. Every entry has a published-paper citation with arXiv ID
+# (or n/a + venue if there is no preprint). Hyperparameters are the cited
+# paper's reported defaults — these are the STARTING points for the 25-iter
+# per-backbone hill climb mandated by the user.
+#
+# Categories map 1-to-1 to DARE-Bench task types:
+#   classification         → tabular classification (binary / multiclass)
+#   regression             → tabular regression
+#   time_series            → univariate or multivariate forecasting / time-series analysis
+#
+# Within each category we distinguish two sub-styles (matching the v1 / v2 split):
+#   *_IF / *_XF (v1) — instruction-following: the prompt names an exact pipeline.
+#                       Solving these well is mostly an LLM code-faithfulness problem.
+#                       Our "backbones" here are LLM-code-generation strategies.
+#   *_MM / *_CF (v2) — ML-modeling: free-form. These are the place to deploy SOTA
+#                       ML backbones — XGBoost / CatBoost / FT-Transformer / TabPFN /
+#                       PatchTST / Chronos-Bolt / Moirai / TimesFM, etc.
+#
+# Composite metric and 25-iter budget are unchanged from dsbench framework, but the
+# inner-split definition differs and is documented in framework/runner_plan.md.
+
+global:
+  iterations_per_backbone: 25
+  composite_metric: "min(val_inner, train_inner) - 0.05 * abs(val_inner - train_inner)"
+  composite_metric_v1_if: "exact_match_inner - 0.05 * deviation_from_reference_pipeline"
+  cooldown_seconds: 30
+  seeds: [42, 0, 99]
+  benchmark_eval_test_touch: "ONCE, only in framework/final_report.py"
+  benchmark_train_policy: "FORBIDDEN — never download Snowflake/dare-bench Train split or SFT trajectories"
+
+# ---------------------------------------------------------------------------
+# Category 1 — classification (Class-IF + Class-MM)
+# ---------------------------------------------------------------------------
+classification:
+  category: classification
+  variants: [Classification-IF, Classification-MM]
+  metric_IF: exact_match_accuracy
+  metric_MM: macro_f1
+  inner_split: "stride-5 interleaved on train_v* rows (60/20/20 → train_inner/val_inner/test_inner)"
+  recommended_backbones:
+
+    - name: xgboost
+      family: gbm
+      paper_full_citation: "Tianqi Chen and Carlos Guestrin. XGBoost: A Scalable Tree Boosting System. KDD 2016."
+      arxiv: "arXiv:1603.02754"
+      why_it_fits_this_category: "Strongest general-purpose tabular baseline; handles mixed numeric/categorical (via OHE), missingness, and class imbalance natively. Default reference for any tabular classifier on Kaggle-style data — exactly what DARE-Bench MM tasks resemble."
+      hyperparameters:
+        n_estimators: 1500
+        learning_rate: 0.03
+        max_depth: 6
+        subsample: 0.8
+        colsample_bytree: 0.8
+        min_child_weight: 1
+        gamma: 0
+        reg_lambda: 1.0
+        reg_alpha: 0
+        early_stopping_rounds: 50
+        eval_metric_binary: logloss
+        eval_metric_multiclass: mlogloss
+      notes: "CPU-only fits the README mandate ('using only CPU resources') for MM tasks. For IF tasks, only use as a sanity check — the instruction may pin a different estimator."
+
+    - name: catboost
+      family: gbm
+      paper_full_citation: "Liudmila Prokhorenkova, Gleb Gusev, Aleksandr Vorobev, Anna Veronika Dorogush, Andrey Gulin. CatBoost: unbiased boosting with categorical features. NeurIPS 2018."
+      arxiv: "arXiv:1706.09516"
+      why_it_fits_this_category: "Native categorical handling via target statistics — DARE-Bench MM tasks often have raw string categoricals (brand, color, breed) and CatBoost out-performs XGBoost on those without explicit OHE. Strong baseline for class-MM."
+      hyperparameters:
+        iterations: 2000
+        depth: 6
+        learning_rate: 0.03
+        l2_leaf_reg: 3
+        random_strength: 1.0
+        bagging_temperature: 1.0
+        early_stopping_rounds: 100
+        loss_function_binary: Logloss
+        loss_function_multiclass: MultiClass
+      notes: "Set cat_features explicitly from metadata.txt parsing (do NOT read verify/all_metadata.json — that's forbidden)."
+
+    - name: ft_transformer
+      family: tabular-transformer
+      paper_full_citation: "Yury Gorishniy, Ivan Rubachev, Valentin Khrulkov, Artem Babenko. Revisiting Deep Learning Models for Tabular Data. NeurIPS 2021."
+      arxiv: "arXiv:2106.11189"
+      why_it_fits_this_category: "Strongest neural baseline on tabular benchmarks; closes the GBM gap on datasets >10 k rows (matches DARE-Bench size). Useful when the MM instruction wants a single model (no stacking)."
+      hyperparameters:
+        epochs: 100
+        patience: 15
+        lr: 1.0e-4
+        warmup: 5
+        scheduler: cosine
+        batch: 64
+        wd: 1.0e-5
+        optimizer: AdamW
+        loss_binary: bce_with_logits
+        loss_multiclass: cross_entropy
+        d_token: 192
+        n_blocks: 3
+        attention_dropout: 0.2
+        ffn_dropout: 0.1
+      notes: "Use rtdl-revisiting-models reference impl. CPU acceptable on small data; switch to 16-GB GPU when n>50k."
+
+    - name: tabpfn
+      family: foundation-tabular
+      paper_full_citation: "Noah Hollmann, Samuel Müller, Katharina Eggensperger, Frank Hutter. TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second. ICLR 2023."
+      arxiv: "arXiv:2207.01848"
+      why_it_fits_this_category: "Zero-training in-context tabular classifier; outperforms GBMs on n ≤ 1000. Many DARE-Bench MM tasks have val_v2 with <1k rows — TabPFN is essentially free SOTA there."
+      hyperparameters:
+        n_ensemble_configurations: 32
+        device: cpu
+        N_inferences_per_data: 32
+      notes: "TabPFN v2 (2024) handles n up to 10k. For n > 10k fall back to xgboost. Refuses to do regression natively — classification only here."
+
+    - name: llm_codegen_if
+      family: llm-prompted-pipeline
+      paper_full_citation: "Yujia Li et al. Competition-level code generation with AlphaCode. Science 2022. + Roziere et al. Code Llama: Open Foundation Models for Code. 2023."
+      arxiv: "arXiv:2308.12950"
+      why_it_fits_this_category: "Class-IF tasks REQUIRE reproducing the prompt-specified pipeline verbatim. The right 'backbone' is an LLM code-generator constrained by a structured-output grammar. Iterating on the prompt template = our 25-iter hill climb on IF tasks."
+      hyperparameters:
+        temperature: 0.0
+        max_tokens: 4096
+        top_p: 1.0
+        retry_budget: 3
+        stop_on_executor_error: true
+      notes: "Hill-climb axes for IF: prompt structure, few-shot example count, code-template skeleton, post-hoc filter validators, retry-on-error budget. Forbidden inputs: verify/all_metadata.json."
+
+# ---------------------------------------------------------------------------
+# Category 2 — regression (Reg-IF + Reg-MM)
+# ---------------------------------------------------------------------------
+regression:
+  category: regression
+  variants: [Regression-IF, Regression-MM]
+  metric_IF: exact_match_all_close
+  metric_MM: clipped_r2
+  inner_split: "stride-5 interleaved on train_v* rows (60/20/20 → train_inner/val_inner/test_inner)"
+  recommended_backbones:
+
+    - name: lightgbm
+      family: gbm
+      paper_full_citation: "Guolin Ke, Qi Meng, Thomas Finley, Taifeng Wang, Wei Chen, Weidong Ma, Qiwei Ye, Tie-Yan Liu. LightGBM: A Highly Efficient Gradient Boosting Decision Tree. NeurIPS 2017."
+      arxiv: "n/a (NeurIPS 2017; technical report at https://lightgbm.readthedocs.io)"
+      why_it_fits_this_category: "Histogram-based GBM with leaf-wise growth — fastest GBM training on the n=5k–100k DARE-Bench regression tasks, with high accuracy. Default winner on tabular regression Kaggle competitions."
+      hyperparameters:
+        n_estimators: 2000
+        num_leaves: 63
+        learning_rate: 0.03
+        feature_fraction: 0.8
+        bagging_fraction: 0.8
+        min_data_in_leaf: 20
+        early_stopping_rounds: 50
+        objective: regression
+        metric: rmse
+      notes: "Use callbacks for early stopping on val_inner. Set monotone_constraints if metadata.txt names a monotone feature."
+
+    - name: catboost_regressor
+      family: gbm
+      paper_full_citation: "Liudmila Prokhorenkova, Gleb Gusev, Aleksandr Vorobev, Anna Veronika Dorogush, Andrey Gulin. CatBoost: unbiased boosting with categorical features. NeurIPS 2018."
+      arxiv: "arXiv:1706.09516"
+      why_it_fits_this_category: "Same categorical-handling advantage as for classification, plus its 'Huber' / 'Quantile' losses help on long-tailed targets (e.g. price, sales). Robust default for Reg-MM."
+      hyperparameters:
+        iterations: 2000
+        depth: 6
+        learning_rate: 0.03
+        l2_leaf_reg: 3
+        random_strength: 1.0
+        bagging_temperature: 1.0
+        early_stopping_rounds: 100
+        loss_function: RMSE
+      notes: "Switch to Huber for tasks where RMSE is dominated by 2-σ outliers (gold-price, stock-price, salary)."
+
+    - name: ngboost
+      family: probabilistic-gbm
+      paper_full_citation: "Tony Duan, Anand Avati, Daisy Yi Ding, Khanh K. Thai, Sanjay Basu, Andrew Y. Ng, Alejandro Schuler. NGBoost: Natural Gradient Boosting for Probabilistic Prediction. ICML 2020."
+      arxiv: "arXiv:1910.03225"
+      why_it_fits_this_category: "Produces calibrated predictive distributions — useful when the v1 IF metric is np.allclose (tight numeric agreement). NGBoost's natural-gradient updates give stable point estimates even with small n."
+      hyperparameters:
+        n_estimators: 500
+        learning_rate: 0.01
+        natural_gradient: true
+        dist: Normal
+        minibatch_frac: 0.5
+      notes: "Use Laplace for heavy-tailed targets. Slow vs LightGBM but useful for the per-prediction uncertainty channel."
+
+    - name: ft_transformer_regressor
+      family: tabular-transformer
+      paper_full_citation: "Yury Gorishniy, Ivan Rubachev, Valentin Khrulkov, Artem Babenko. Revisiting Deep Learning Models for Tabular Data. NeurIPS 2021."
+      arxiv: "arXiv:2106.11189"
+      why_it_fits_this_category: "Same model family as classification; switch to MSE / Huber head. Closes the GBM gap on tasks where features interact non-additively (e.g. real-estate, used-car). Useful neural sibling for Reg-MM."
+      hyperparameters:
+        epochs: 150
+        patience: 15
+        lr: 1.0e-4
+        warmup: 5
+        scheduler: cosine
+        batch: 64
+        wd: 1.0e-5
+        optimizer: AdamW
+        loss: huber
+        delta: 1.0
+        d_token: 192
+        n_blocks: 3
+      notes: "Standardize the target (z-score on train_inner only); de-standardize before scoring."
+
+    - name: tabpfn_regressor
+      family: foundation-tabular
+      paper_full_citation: "Noah Hollmann, Samuel Müller, Lennart Purucker, Arjun Krishnakumar, Max Körfer, Shi Bin Hoo, Robin Tibor Schirrmeister, Frank Hutter. Accurate predictions on small data with a tabular foundation model. Nature 2025."
+      arxiv: "arXiv:2501.00010"
+      why_it_fits_this_category: "TabPFN v2 (2025 Nature paper) supports regression and scales to n ≤ 10 k. Frontier zero-training baseline for Reg-MM on smaller datasets — relevant for ~30 % of DARE-Bench reg tasks."
+      hyperparameters:
+        n_ensemble_configurations: 32
+        device: cpu
+      notes: "Replaces older PFNs Regressor wrappers. Use only when n_train_inner ≤ 10 000."
+
+    - name: llm_codegen_if
+      family: llm-prompted-pipeline
+      paper_full_citation: "Roziere et al. Code Llama: Open Foundation Models for Code. 2023. + Achiam et al. GPT-4 Technical Report. 2023."
+      arxiv: "arXiv:2308.12950"
+      why_it_fits_this_category: "Reg-IF tasks pin a specific sklearn estimator (DecisionTreeRegressor with random_state=22, LinearRegression with default params, etc.) — solving them is again a code-faithfulness problem. The hill-climb 25 iters on prompt scaffolding."
+      hyperparameters:
+        temperature: 0.0
+        max_tokens: 4096
+        retry_budget: 3
+      notes: "Same hill-climb axes as classification IF."
+
+# ---------------------------------------------------------------------------
+# Category 3 — time_series (TS-XF + TS-CF)
+# ---------------------------------------------------------------------------
+time_series:
+  category: time_series
+  variants: [TimeSeries-XF, TimeSeries-CF]
+  metric_XF: clipped_r2
+  metric_CF: clipped_r2
+  inner_split: "temporal 70/15/15 on train.csv → train_inner / val_inner / test_inner (no shuffling)"
+  recommended_backbones:
+
+    - name: gbm_with_lag_features
+      family: gbm-ts
+      paper_full_citation: "Bryan Lim, Sercan O. Arik, Nicolas Loeff, Tomas Pfister. Temporal Fusion Transformers for Interpretable Multi-horizon Time Series Forecasting. International Journal of Forecasting 2021. (For the lag-feature recipe baseline.)"
+      arxiv: "arXiv:1912.09363"
+      why_it_fits_this_category: "Classical lag-feature LightGBM is the strongest hand-tuned baseline on Kaggle TS (M5, web-traffic). On DARE-Bench TS-XF (exogenous features given), GBM with lag-X features routinely beats neural models when n_train ≤ 5k."
+      hyperparameters:
+        n_estimators: 2000
+        num_leaves: 63
+        learning_rate: 0.03
+        feature_fraction: 0.8
+        bagging_fraction: 0.8
+        early_stopping_rounds: 50
+        objective: regression
+      notes: "Feature recipe: lag {1, 7, 14, 30}, rolling-mean / rolling-std {7, 14, 30}, day-of-week / month one-hots, calendar features. Per the metadata.txt only — never read verify/."
+
+    - name: patchtst
+      family: transformer-ts
+      paper_full_citation: "Yuqi Nie, Nam H. Nguyen, Phanwadee Sinthong, Jayant Kalagnanam. A Time Series is Worth 64 Words: Long-term Forecasting with Transformers. ICLR 2023."
+      arxiv: "arXiv:2211.14730"
+      why_it_fits_this_category: "Patch-tokenization Transformer; SOTA on Informer / ETT / Weather benchmarks. Best when seq_len ≥ 60 (most DARE-Bench TS tasks qualify)."
+      hyperparameters:
+        epochs: 100
+        patience: 20
+        lr: 1.0e-4
+        warmup: 10
+        scheduler: cosine
+        batch: 32
+        wd: 1.0e-4
+        optimizer: AdamW
+        loss: mse
+        patch_len: 16
+        stride: 8
+        d_model: 128
+        n_heads: 16
+        n_layers: 3
+      notes: "Requires seq_len ≥ 60. If n_train < 200 timesteps, fall back to gbm_with_lag_features."
+
+    - name: itransformer
+      family: transformer-ts
+      paper_full_citation: "Yong Liu, Tengge Hu, Haoran Zhang, Haixu Wang, Shiyu Wang, Lintao Ma, Mingsheng Long. iTransformer: Inverted Transformers Are Effective for Time Series Forecasting. ICLR 2024."
+      arxiv: "arXiv:2310.06625"
+      why_it_fits_this_category: "Inverts the transformer attention axis (variates instead of time). Strong on multivariate datasets — DARE-Bench TS-XF tasks have exogenous features ('non-target features provided'), exactly the setup iTransformer dominates."
+      hyperparameters:
+        epochs: 150
+        patience: 20
+        lr: 5.0e-5
+        warmup: 10
+        scheduler: cosine
+        batch: 32
+        wd: 0
+        optimizer: AdamW
+        loss: mse
+        d_model: 128
+        n_heads: 8
+        n_layers: 3
+        use_norm: true
+      notes: "Recommended primary for TS-XF (v1, exogenous features). For TS-CF (v2, no exogenous), patchtst or chronos_bolt usually win."
+
+    - name: timemixer
+      family: mlp-mixer-ts
+      paper_full_citation: "Shiyu Wang, Haixu Wang, Yong Liu, Jiawei Zhuang, Mingsheng Long. TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting. ICLR 2024."
+      arxiv: "arXiv:2405.14616"
+      why_it_fits_this_category: "Pure MLP-mixer — fastest non-trivial neural baseline; usually within 1 % of patchtst on long-horizon forecasts. Useful when the 25-iter budget is tight."
+      hyperparameters:
+        epochs: 100
+        patience: 15
+        lr: 1.0e-3
+        warmup: 5
+        scheduler: cosine
+        batch: 32
+        wd: 1.0e-5
+        optimizer: AdamW
+        loss: mse
+        down_sampling_layers: 3
+        down_sampling_window: 2
+      notes: "Faster to train than patchtst — good first-cut neural baseline."
+
+    - name: chronos_bolt
+      family: foundation-ts
+      paper_full_citation: "Abdul Fatir Ansari, Lorenzo Stella, Caner Turkmen, Xiyuan Zhang, Pedro Mercado, Huibin Shen, Oleksandr Shchur, Syama Sundar Rangapuram, Sebastian Pineda Arango, Shubham Kapoor, Jasper Zschiegner, Danielle C. Maddix, Hao Wang, Michael W. Mahoney, Kari Torkkola, Andrew Gordon Wilson, Michael Bohlke-Schneider, Yuyang Wang. Chronos: Learning the Language of Time Series. TMLR 2024."
+      arxiv: "arXiv:2403.07815"
+      why_it_fits_this_category: "Zero-shot foundation model for univariate forecasting. Chronos-Bolt-small fits on 16 GB GPU. Strong default for TS-CF (canonical forecasting, no exogenous features) on tasks with n < 1000."
+      hyperparameters:
+        epochs: 15
+        patience: 5
+        lr: 5.0e-5
+        warmup: 2
+        scheduler: cosine
+        batch: 32
+        wd: 1.0e-5
+        optimizer: AdamW
+        mode: fine-tune
+        context_length: 512
+        prediction_length: variable
+      notes: "Use chronos-bolt-small or chronos-bolt-base. Zero-shot is also competitive — try both."
+
+    - name: timesfm
+      family: foundation-ts
+      paper_full_citation: "Abhimanyu Das, Weihao Kong, Rajat Sen, Yichen Zhou. A Decoder-Only Foundation Model for Time-Series Forecasting. ICML 2024."
+      arxiv: "arXiv:2310.10688"
+      why_it_fits_this_category: "200-M-param decoder-only TS foundation model; zero-shot SOTA on Monash / GiftEval benchmarks. Excellent fallback for TS-CF when fine-tuning isn't worth the budget."
+      hyperparameters:
+        epochs: 20
+        patience: 5
+        lr: 1.0e-4
+        warmup: 2
+        scheduler: cosine
+        batch: 32
+        wd: 1.0e-5
+        optimizer: AdamW
+        mode: head-only
+        context_length: 512
+        horizon: variable
+      notes: "Use timesfm-1.0-200m or timesfm-2.0-500m. Head-only PEFT on 16 GB GPU."
+
+    - name: moirai
+      family: foundation-ts
+      paper_full_citation: "Gerald Woo, Chenghao Liu, Akshat Kumar, Caiming Xiong, Silvio Savarese, Doyen Sahoo. Unified Training of Universal Time Series Forecasting Transformers. ICML 2024."
+      arxiv: "arXiv:2402.02592"
+      why_it_fits_this_category: "Multivariate-capable TS foundation model — explicitly handles exogenous features and irregular sampling. Best fit for TS-XF (v1, exogenous) when the task has many covariates."
+      hyperparameters:
+        epochs: 20
+        patience: 5
+        lr: 1.0e-4
+        warmup: 2
+        scheduler: cosine
+        batch: 32
+        wd: 0
+        optimizer: AdamW
+        mode: PEFT
+        context_length: 1024
+        patch_size: 32
+      notes: "Sizes: moirai-1.0-small (14 M), moirai-1.0-base (91 M). Base fits 16 GB easily."
+
+    - name: time_moe
+      family: foundation-ts
+      paper_full_citation: "Xiaoming Shi, Shiyu Wang, Yuqi Nie, Dianqi Li, Zhou Ye, Qingsong Wen, Ming Jin. Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts. ICLR 2025."
+      arxiv: "arXiv:2409.16040"
+      why_it_fits_this_category: "Largest MoE TS foundation model (200M–2.4B params). SOTA on long-horizon forecasting at the cost of fine-tuning compute. Use as the 'frontier' baseline for TS-CF."
+      hyperparameters:
+        epochs: 20
+        patience: 5
+        lr: 1.0e-4
+        warmup: 2
+        scheduler: cosine
+        batch: 32
+        wd: 1.0e-5
+        optimizer: AdamW
+        mode: PEFT
+        load_balance_loss_weight: 0.01
+      notes: "200M variant fits 16 GB GPU. 2.4B requires LoRA + offload."
+
+    - name: llm_codegen_xf
+      family: llm-prompted-pipeline
+      paper_full_citation: "Roziere et al. Code Llama: Open Foundation Models for Code. 2023."
+      arxiv: "arXiv:2308.12950"
+      why_it_fits_this_category: "TS-XF v1 is instruction-style — the prompt names exact column handling. Code-LLM with strict template is the right backbone, separate from the modeling backbones above."
+      hyperparameters:
+        temperature: 0.0
+        max_tokens: 4096
+        retry_budget: 3
+      notes: "Hill-climb the prompt skeleton & retry validators."
+
+# ---------------------------------------------------------------------------
+# Per-variant default backbone slate (used to seed the 25-iter loop)
+# ---------------------------------------------------------------------------
+variant_to_backbones:
+  Classification-IF:
+    primary: [llm_codegen_if]
+    secondary: [xgboost, catboost]
+    iter_budget: 25
+    metric: exact_match_accuracy
+    notes: "Primary axis: prompt scaffold. Secondary: GBM sanity check that the reference pipeline is at least as good as a default-params GBM."
+
+  Classification-MM:
+    primary: [xgboost, catboost, ft_transformer]
+    secondary: [tabpfn]
+    iter_budget: 25
+    metric: macro_f1
+    notes: "GBM first (24 iters), neural follow-up (25 iters). TabPFN only if n_train ≤ 10000."
+
+  Regression-IF:
+    primary: [llm_codegen_if]
+    secondary: [lightgbm, catboost_regressor]
+    iter_budget: 25
+    metric: exact_match_all_close
+
+  Regression-MM:
+    primary: [lightgbm, catboost_regressor, ft_transformer_regressor]
+    secondary: [ngboost, tabpfn_regressor]
+    iter_budget: 25
+    metric: clipped_r2
+
+  TimeSeries-XF:
+    primary: [gbm_with_lag_features, itransformer, moirai]
+    secondary: [patchtst, timemixer]
+    iter_budget: 25
+    metric: clipped_r2
+    notes: "Exogenous covariates available — favour models that use them (iTransformer, Moirai, GBM-with-lag)."
+
+  TimeSeries-CF:
+    primary: [patchtst, chronos_bolt, timesfm]
+    secondary: [time_moe, gbm_with_lag_features]
+    iter_budget: 25
+    metric: clipped_r2
+    notes: "Canonical (no exogenous) — TS foundation models shine."

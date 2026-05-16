@@ -1,0 +1,2594 @@
+[
+  {
+    "task": "aaronisomaisom3-canine-wellness-dataset-synthetic-10k-samples-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "aaronisomaisom3-canine-wellness-dataset-synthetic-10k-samples-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "aaryanmavaninew-hyperparameter-tuned-crop-yield-ml-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "aaryanmavaninew-hyperparameter-tuned-crop-yield-ml-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "abdulrahmanqaten-synthetic-customer-churn-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "abdulrahmanqaten-synthetic-customer-churn-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "abhinav099802-algerian-forest-fire-dataset-no-errors-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "abhinav099802-algerian-forest-fire-dataset-no-errors-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "adeniranstephen-obesity-prediction-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "adeniranstephen-obesity-prediction-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "agrafintech-financial-data-of-turkish-public-companies-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "agrafintech-financial-data-of-turkish-public-companies-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "aimlveera-counterfeit-product-detection-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "aimlveera-counterfeit-product-detection-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "akashbommidi-customer-support-data-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "akashbommidi-customer-support-data-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "akshatsharma2-all-in-one-dataset-for-preprocessing-practice-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "akshatsharma2-all-in-one-dataset-for-preprocessing-practice-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "albertobircoci-support-ticket-priority-dataset-50k-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "albertobircoci-support-ticket-priority-dataset-50k-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "amldvvs-avocado-ripeness-classification-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "amldvvs-avocado-ripeness-classification-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "anandshaw2001-consumer-complaints-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "anandshaw2001-consumer-complaints-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "aneevinay-thyroid-cancer-recurrence-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "aneevinay-thyroid-cancer-recurrence-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "anirudhsub-twizzlerdata-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "anirudhsub-twizzlerdata-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "brsahan-mouse-viral-infection-study-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "brsahan-mouse-viral-infection-study-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "csourire-datos-morfolgicos-de-100-especies-de-hongos-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "csourire-datos-morfolgicos-de-100-especies-de-hongos-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "deaneshtakkallapati-retail-sales-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "deaneshtakkallapati-retail-sales-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "denvermagtibay-metro-manila-flood-prediction-20162020-daily-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "denvermagtibay-metro-manila-flood-prediction-20162020-daily-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "developerghost-intrusion-detection-logs-normal-bot-scan-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "developerghost-intrusion-detection-logs-normal-bot-scan-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ehsanesmaeili-red-and-white-wine-quality-merged-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ehsanesmaeili-red-and-white-wine-quality-merged-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ethancratchley-email-phishing-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ethancratchley-email-phishing-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "hbugrae-best-selling-steam-games-of-all-time-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "hbugrae-best-selling-steam-games-of-all-time-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "hemajitpatel-superheros-abilities-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "hemajitpatel-superheros-abilities-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ianktoo-moodify-data-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ianktoo-moodify-data-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jacopoferretti-bbc-articles-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jacopoferretti-bbc-articles-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jacopoferretti-expedia-travel-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jacopoferretti-expedia-travel-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jiaoyouzhang-stock-pledge-defaults-prediction-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jiaoyouzhang-stock-pledge-defaults-prediction-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jisongxiao-synthetic-fraud-dataset-medium-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jisongxiao-synthetic-fraud-dataset-medium-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "johnkiriba-customer-segmentation-transactions-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "johnkiriba-customer-segmentation-transactions-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "juice0lover-users-vs-bots-classification-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "juice0lover-users-vs-bots-classification-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "kapturovalexander-which-game-of-thrones-characters-will-die-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "kapturovalexander-which-game-of-thrones-characters-will-die-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "kelvinobiri-credit-card-transactions-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "kelvinobiri-credit-card-transactions-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "madhuraatmarambhagat-crop-recommendation-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "madhuraatmarambhagat-crop-recommendation-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "marshalpatel3558-breast-cancer-prediction-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "marshalpatel3558-breast-cancer-prediction-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "marshalpatel3558-diabetes-prediction-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "marshalpatel3558-diabetes-prediction-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "marshalpatel3558-diabetes-prediction-dataset-legit-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "marshalpatel3558-diabetes-prediction-dataset-legit-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "milapgohil-flavorsense-tastes-predicted-by-life-and-climate-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "milapgohil-flavorsense-tastes-predicted-by-life-and-climate-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "muhammadwaqas023-pipeline-dataset-in-oil-and-gas-sector-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "muhammadwaqas023-pipeline-dataset-in-oil-and-gas-sector-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nenadbalaneskovic-task-1-data-set-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nenadbalaneskovic-task-1-data-set-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "poushal02-student-academic-stress-real-world-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "poushal02-student-academic-stress-real-world-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "prekshad2166-food-expiry-tracker-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "prekshad2166-food-expiry-tracker-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "rafaelpivetta-deteccao-fraude-estorno-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "rafaelpivetta-deteccao-fraude-estorno-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "rakeshkapilavai-ai-tool-usage-by-indian-college-students-2025-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "rakeshkapilavai-ai-tool-usage-by-indian-college-students-2025-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "rakeshkapilavai-extrovert-vs-introvert-behavior-data-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "rakeshkapilavai-extrovert-vs-introvert-behavior-data-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "raqhea-medium-app-reviews-from-google-play-store-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "raqhea-medium-app-reviews-from-google-play-store-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "sahideseker-fraud-detection-in-transactions-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "sahideseker-fraud-detection-in-transactions-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "sahideseker-wine-quality-classification-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "sahideseker-wine-quality-classification-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "samikshadalvi-pcos-diagnosis-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "samikshadalvi-pcos-diagnosis-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "shahnawaj9-diabetes-database-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "shahnawaj9-diabetes-database-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "shahriarkabir-procurement-strategy-dataset-for-kraljic-matrix-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "shahriarkabir-procurement-strategy-dataset-for-kraljic-matrix-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "shankar3234-ping-pong-game-playing-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "shankar3234-ping-pong-game-playing-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "shantanugarg274-heart-prediction-dataset-quantum-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "shantanugarg274-heart-prediction-dataset-quantum-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "storytellerman-mecfs-vs-depression-classification-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "storytellerman-mecfs-vs-depression-classification-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "tanishksharma9905-top-popular-anime-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "tanishksharma9905-top-popular-anime-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "toystory2-ehr-vendor-count-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "toystory2-ehr-vendor-count-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "uom190346a-ai-generated-ghibli-style-image-trends-2025-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "uom190346a-ai-generated-ghibli-style-image-trends-2025-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "vinothkannaece-5g-network-data-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "vinothkannaece-5g-network-data-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "vishushekhar-pokemonunitedataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "vishushekhar-pokemonunitedataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "willianoliveiragibin-europe-mothers-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "willianoliveiragibin-europe-mothers-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "yagizfiratt-turkish-superleague-players-salaries-20242025-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "yagizfiratt-turkish-superleague-players-salaries-20242025-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "yanghu583-electric-vehicle-population-data-2025-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "yanghu583-electric-vehicle-population-data-2025-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "yasserhessein-multiclass-diabetes-dataset-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "yasserhessein-multiclass-diabetes-dataset-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-1985-auto-imports-dataset-uci-ml-repository-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-1985-auto-imports-dataset-uci-ml-repository-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-air-quality-2024-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-air-quality-2024-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-global-air-quality-2023-6-cities-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-global-air-quality-2023-6-cities-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-industrial-residential-air-quality-classification-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-industrial-residential-air-quality-classification-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "zahidmughal2343-global-cancer-patients-2015-2024-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "zahidmughal2343-global-cancer-patients-2015-2024-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "zahidmughal2343-supplement-sales-data-class__v1",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "zahidmughal2343-supplement-sales-data-class__v2",
+    "category": "classification",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "abhiramasdf-indian-used-cars-dataset-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "abhiramasdf-indian-used-cars-dataset-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "adilshamim8-predict-calorie-expenditure-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "adilshamim8-predict-calorie-expenditure-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ahmetarifsari-izmir-water-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ahmetarifsari-izmir-water-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ai4a-lab-nanofluid-density-prediction-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ai4a-lab-nanofluid-density-prediction-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ayushmanyashaswi-car-data-small-dataset-good-for-learning-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ayushmanyashaswi-car-data-small-dataset-good-for-learning-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ayushmanyashaswi-gold-price-2000-rows-of-data-yashaswi-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ayushmanyashaswi-gold-price-2000-rows-of-data-yashaswi-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "brsahan-extensive-used-car-price-for-predictive-modeling-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "brsahan-extensive-used-car-price-for-predictive-modeling-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "carlmcbrideellis-data-anscombes-quartet-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "carlmcbrideellis-data-anscombes-quartet-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "cyberevil545-youtube-videos-data-for-ml-and-trend-analysis-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "cyberevil545-youtube-videos-data-for-ml-and-trend-analysis-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "developerghost-climate-in-india-daily-weather-data-2000-2024-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "developerghost-climate-in-india-daily-weather-data-2000-2024-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "digantabhattacharya-usa-house-price-index-and-macroeconomic-variables-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "digantabhattacharya-usa-house-price-index-and-macroeconomic-variables-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "edomingo-catalonia-water-resource-daily-monitoring-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "edomingo-catalonia-water-resource-daily-monitoring-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "electromarine-steam-alternator-generator-log-2005-synthetic-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "electromarine-steam-alternator-generator-log-2005-synthetic-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "filippomonte-premier-league-past-3-seasons-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "filippomonte-premier-league-past-3-seasons-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "gmudit-employer-data-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "gmudit-employer-data-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "hbugrae-best-selling-steam-games-of-all-time-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "hbugrae-best-selling-steam-games-of-all-time-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "hemajitpatel-superheros-abilities-dataset-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "hemajitpatel-superheros-abilities-dataset-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jacopoferretti-lung-capacity-of-kids-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jacopoferretti-lung-capacity-of-kids-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jacopoferretti-parents-heights-vs-children-heights-galton-data-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jacopoferretti-parents-heights-vs-children-heights-galton-data-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jacopoferretti-wages-and-education-of-young-males-dataset-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jacopoferretti-wages-and-education-of-young-males-dataset-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jayaantanaath-student-habits-vs-academic-performance-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "jayaantanaath-student-habits-vs-academic-performance-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "khwaishsaxena-vehicle-price-prediction-dataset-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "khwaishsaxena-vehicle-price-prediction-dataset-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "luvathoms-portugal-real-estate-2024-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "luvathoms-portugal-real-estate-2024-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "maruf99alam-computer-parts-sales-dataset-for-demand-forcasting-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "maruf99alam-computer-parts-sales-dataset-for-demand-forcasting-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "mikhailhushchyn-dss-performance-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "mikhailhushchyn-dss-performance-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "milapgohil-car-dataset-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "milapgohil-car-dataset-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "milapgohil-foucsscore-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "milapgohil-foucsscore-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "mrsimple07-beamforming-data-analysis-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "mrsimple07-beamforming-data-analysis-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "muhamedumarjamil-crypto-and-gold-prices-dataset-20152025-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "muhamedumarjamil-crypto-and-gold-prices-dataset-20152025-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nanjum27-metamaterial-absorber-dataset-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nanjum27-metamaterial-absorber-dataset-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nicolsvrancovich-el-ateneo-marketplace-books-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nicolsvrancovich-el-ateneo-marketplace-books-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ozanguneyli-turkish-airlines-thyao-dataset-for-ml-models-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ozanguneyli-turkish-airlines-thyao-dataset-for-ml-models-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "renecardoso-housing-prices-in-cdmx-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "renecardoso-housing-prices-in-cdmx-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "rohansardar-linear-regression-synthetic-data-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "rohansardar-linear-regression-synthetic-data-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "sahideseker-student-performance-estimation-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "sahideseker-student-performance-estimation-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "sautkin-cleaned-supercon-from-nims-rdf-1-2-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "sautkin-cleaned-supercon-from-nims-rdf-1-2-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "shahriarkabir-linear-performance-pricing-lpp-pricing-dataset-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "shahriarkabir-linear-performance-pricing-lpp-pricing-dataset-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "tanishksharma9905-global-economic-indicators-20102025-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "tanishksharma9905-global-economic-indicators-20102025-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "therohithanand-used-car-price-prediction-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "therohithanand-used-car-price-prediction-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-1985-auto-imports-dataset-uci-ml-repository-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-1985-auto-imports-dataset-uci-ml-repository-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-air-quality-2024-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-air-quality-2024-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-global-air-quality-2023-6-cities-reg__v1",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-global-air-quality-2023-6-cities-reg__v2",
+    "category": "regression",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "abdelrahmannasrsleem-us-monthly-retail-and-food-services-sales-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "abdelrahmannasrsleem-us-monthly-retail-and-food-services-sales-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "abhishekjaiswal4896-store-sales-dataset-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "abhishekjaiswal4896-store-sales-dataset-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "adilshamim8-apple-stock-price-trends-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "adilshamim8-apple-stock-price-trends-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "albertobircoci-top10-cryptocurrencies-03-2025-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "albertobircoci-top10-cryptocurrencies-03-2025-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "anandshaw2001-top-spotify-songs-in-countries-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "anandshaw2001-top-spotify-songs-in-countries-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "andrewmvd-brazilian-stock-market-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "andrewmvd-brazilian-stock-market-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ankit07chy-parking-dynamic-dataset-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ankit07chy-parking-dynamic-dataset-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "atomicd-retail-store-inventory-and-demand-forecasting-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "atomicd-retail-store-inventory-and-demand-forecasting-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "azminetoushikwasi-aqi-air-quality-index-scheduled-daily-update-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "azminetoushikwasi-aqi-air-quality-index-scheduled-daily-update-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "bahadirbor-bist-automotive-stocks-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "bahadirbor-bist-automotive-stocks-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "beatafaron-fmcg-daily-sales-data-to-2022-2024-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "beatafaron-fmcg-daily-sales-data-to-2022-2024-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "developerghost-intrusion-detection-logs-normal-bot-scan-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "developerghost-intrusion-detection-logs-normal-bot-scan-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "doauinc-oldschool-runescape-bond-price-history-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "doauinc-oldschool-runescape-bond-price-history-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "edomingo-catalonia-water-resource-daily-monitoring-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "edomingo-catalonia-water-resource-daily-monitoring-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "farukece-tasmania-temp-aq-data-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "farukece-tasmania-temp-aq-data-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ihelon-coffee-sales-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ihelon-coffee-sales-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "irhsa15-householdenergy-timeseries-processed-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "irhsa15-householdenergy-timeseries-processed-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "justushelo-new-orders-in-manufacturing-original-index-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "justushelo-new-orders-in-manufacturing-original-index-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "kalilurrahman-netflix-stock-data-live-and-latest-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "kalilurrahman-netflix-stock-data-live-and-latest-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "kalilurrahman-starbucks-stock-data-live-and-latest-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "kalilurrahman-starbucks-stock-data-live-and-latest-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "marbin-lake-kariba-reservoir-data-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "marbin-lake-kariba-reservoir-data-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "matiflatif-amazon-complete-stocks-data-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "matiflatif-amazon-complete-stocks-data-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "mcapurso-european-flight-arrivals-from-2016-to-2024-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "mcapurso-european-flight-arrivals-from-2016-to-2024-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "meharshanali-amazon-stocks-2025-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "meharshanali-amazon-stocks-2025-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "michau96-operating-system-market-2009-2023-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "michau96-operating-system-market-2009-2023-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "michau96-social-media-popularity-2009-2023-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "michau96-social-media-popularity-2009-2023-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "michealknight-personal-ecommerce-website-ad-cost-and-viewer-count-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "michealknight-personal-ecommerce-website-ad-cost-and-viewer-count-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "naphtaly-sensordatarandomgenerated-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "naphtaly-sensordatarandomgenerated-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nenadbalaneskovic-task-1-data-set-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nenadbalaneskovic-task-1-data-set-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nicolasgonzalezmunoz-earthquakes-on-chile-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nicolasgonzalezmunoz-earthquakes-on-chile-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nikhil1e9-netflix-stock-price-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nikhil1e9-netflix-stock-price-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nikitamanaenkov-financial-giants-and-stock-indices-historical-data-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nikitamanaenkov-financial-giants-and-stock-indices-historical-data-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nikitamanaenkov-solar-system-bodies-positions-2020-2024-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nikitamanaenkov-solar-system-bodies-positions-2020-2024-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nilesh2042-air-traffic-passenger-trends-usa-20052024-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "nilesh2042-air-traffic-passenger-trends-usa-20052024-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ozanguneyli-turkish-airlines-thyao-dataset-for-ml-models-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "ozanguneyli-turkish-airlines-thyao-dataset-for-ml-models-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "philiphyde1-time-series-supply-chain-dataset-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "philiphyde1-time-series-supply-chain-dataset-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "pienik-unemployment-in-canada-by-province-1976-present-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "pienik-unemployment-in-canada-by-province-1976-present-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "piterfm-2022-ukraine-russian-war-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "piterfm-2022-ukraine-russian-war-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "pradeep13-15min-electricity-load-data-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "pradeep13-15min-electricity-load-data-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "pranjalyadav92905-apple-stock-and-other-key-companies-data-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "pranjalyadav92905-apple-stock-and-other-key-companies-data-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "punyaslokaprusty-covid-19-tracking-in-usa-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "punyaslokaprusty-covid-19-tracking-in-usa-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "rohanakkineni-telangana-weather-data-2023-2025-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "rohanakkineni-telangana-weather-data-2023-2025-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "samanfatima7-crypto-market-snapshot-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "samanfatima7-crypto-market-snapshot-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "senadu34-air-quality-index-in-jakarta-2010-2021-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "senadu34-air-quality-index-in-jakarta-2010-2021-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "sharmajicoder-apple-stock-data-from-2010-to-2024-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "sharmajicoder-apple-stock-data-from-2010-to-2024-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "siddharth0935-global-trend-analysis-2024-synthetic-data-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "siddharth0935-global-trend-analysis-2024-synthetic-data-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "thanujahennayake-sri-lanka-monthly-passenger-data-2012-2018-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "thanujahennayake-sri-lanka-monthly-passenger-data-2012-2018-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "tracketnoisesensor-tracket-urban-noise-dataset-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "tracketnoisesensor-tracket-urban-noise-dataset-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "umutalkn-marmara-fault-earthquake-interactions-20002025-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "umutalkn-marmara-fault-earthquake-interactions-20002025-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "waszabbyryugami-fda-medical-device-with-de-novo-certification-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "waszabbyryugami-fda-medical-device-with-de-novo-certification-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "wydoinn-daily-rainfall-data-india-2009-2024-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "wydoinn-daily-rainfall-data-india-2009-2024-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-google-stock-prices-2015-2024-ts__v1",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  },
+  {
+    "task": "youssefelebiary-google-stock-prices-2015-2024-ts__v2",
+    "category": "time_series",
+    "verdict": "PASS",
+    "warnings": [
+      "Only 0 distinct backbone(s) \u2014 fragility risk"
+    ]
+  }
+]

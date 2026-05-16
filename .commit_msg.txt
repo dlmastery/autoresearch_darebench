@@ -1,0 +1,93 @@
+Initial checkpoint: DARE-bench autoresearch scaffold (324 tasks, 11-agent forensic)
+
+Pre-experiment checkpoint. Apply the autoresearch protocol (mirroring
+dlmastery/autoresearch_dsbench) to the ICLR 2026 DARE-bench from
+Snowflake-Labs, with the eval-only inversion: hill climb on the 324
+eval tasks, NEVER on the 4,274 HuggingFace training tasks.
+
+Coverage
+--------
+- 324 eval-task scaffolds (162 source folders x 2 question variants v1/v2)
+  - classification: 136 (Class-IF 68 + Class-MM 68)
+  - regression:      84 (Reg-IF 42 + Reg-MM 42)
+  - time_series:    104 (TS-XF 52 + TS-CF 52)
+
+Forensic audit (Layer 2, 11 agents)
+-----------------------------------
+A split-hash, B target-leakage, C row-overlap, D distribution-shift,
+E anomaly, F static-code, G temporal, H seed-stability, I refit-
+consistency, J backbone-diversity, **K forbidden-path enforcer**
+(new for DARE-bench).
+
+Agent K surface:
+- Static grep over code/**/*.py, code_versions/**/*.py, repo-root *.py,
+  autoresearch_results/*.json{,l}, memory/*.md
+- Runtime tail of <repo>/data/read_audit.log
+- Match rule: case-insensitive substring containment of any glob-prefix
+  in task_config.json:forbidden_paths
+
+Forbidden surface enumerated per task in registry/tasks.json:forbidden[]:
+- verify/all_metadata.json
+- verify/ground_truth*.csv + ground_truth_v{1,2}.csv
+- verify/simulated_pred_local.csv
+- val_v{1,2}.{csv,sqlite} during hill climb
+- HF train split + SFT trajectories (Snowflake/dare-bench HF dataset)
+
+Three DARE-specific deltas
+--------------------------
+1. TaskConfig.grader_type in {executor, llm_judge, row_metric} with
+   uniform dispatch through _score_grader_rows(); subprocess sandbox
+   for executor; Jaccard-similarity fallback for llm_judge when API
+   keys absent
+2. Prompt-template hill-climb axis: 25 iters cycling 8 cited techniques
+   (CoT, ReAct, self-consistency, plan-and-solve, ToT, least-to-most,
+   reflexion, zero-shot) + compositions + seed variance
+3. Eval-only inversion: eval set partitioned 60/20/20 into
+   eval_train / eval_val / eval_test; runtime ForbiddenPathError
+   sentinel + data/read_audit.log paired with agent K
+
+Layout
+------
+framework/        runner / hill_climb / extended_hill_climb / forensic /
+                  final_report / build_submission / validator / status /
+                  refresh_dashboards / final_audit + CLAUDE_template +
+                  SECTION_MAPPING + sota_catalog (20 backbones)
+tasks/            324 self-contained per-task autoresearch repos
+                  (classification/ / regression/ / time_series/)
+registry/         tasks.json (324 entries) + tasks_by_category.md
+dashboard/        index.html + task_detail.html + md_viewer.html
+                  (rebranded "DARE-bench AutoResearch", accent #4f9eff)
+docs/             _RECON.md (~1200 words) on benchmark structure
+skills/           single-source pack lives in dsbench; this is a
+                  reference symlink target
+
+Pre-experiment state
+--------------------
+- 324/324 validator ok
+- 324/324 forensic PASS (incl. Agent K)
+- 0 experiments run
+- 0 model weights trained
+
+Five open questions for the user before experiments start
+---------------------------------------------------------
+1. Sandbox isolation strategy: replicate Sandbox Fusion HTTP API vs
+   in-process allowlist?
+2. Treat scripts/reference_solution.py --execute output as canonical GT
+   for v1 IF tasks?
+3. LLM backend for IF tasks: local Qwen / Llama on 16 GB GPU vs hosted
+   API (GPT-5 / Claude is what the published baselines used)?
+4. Per-task wall-clock budget: ~1.5 h/task average (~243 GPU-hours
+   total) vs adaptive?
+5. Cross-task pooling: currently FORBIDDEN; revisit only if absolute
+   scores lag on Reg-IF / TS-CF?
+
+Provenance
+----------
+- DARE-bench: Snowflake-Labs/dare-bench (ICLR 2026, Apache-2.0)
+- Protocol: dlmastery/autoresearch (4/20/2026)
+- DSBench sibling: dlmastery/autoresearch_dsbench (82/112 beat, 112/112
+  forensic PASS as of 2026-05-16)
+- Skill pack: dsbench/skills/autoresearch-pack (48 skills, 153/153
+  coverage)
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>

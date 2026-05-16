@@ -1,0 +1,3 @@
+# Abstract — autoresearch on milapgohil_foucsscore_reg (Regression-IF)
+
+DARE-bench regression on regression; eval-only hill climb with arXiv-cited reasoning.

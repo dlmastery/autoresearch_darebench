@@ -1,0 +1,13 @@
+{
+  "task": "siddharth0935-global-trend-analysis-2024-synthetic-data-ts__v2",
+  "category": "time_series",
+  "problem_type": null,
+  "primary_backbone": "xgboost",
+  "first_experiment": {
+    "backbone": "xgboost",
+    "diagnosis": "Fresh DARE-bench autoresearch run on siddharth0935_global-trend-analysis-2024-synthetic-data_ts (TimeSeries-CF) \u2014 anchor the xgboost 25-iter cycle with the sota_catalog default.",
+    "citations": "Chen & Guestrin 2016 KDD 'XGBoost' (arXiv:1603.02754); Wei et al. 2022 NeurIPS 'Chain-of-Thought' (arXiv:2201.11903) for grader tasks.",
+    "hypothesis": "Default config lands in the middle of the literature distribution.",
+    "prediction": "Composite in [0.55, 0.85] for row_metric, pass_rate in [0.2, 0.6] for graders."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "name": "muhamedumarjamil_crypto-and-gold-prices-dataset-20152025_reg (Regression-IF)",
+  "slug": "muhamedumarjamil-crypto-and-gold-prices-dataset-20152025-reg__v1",
+  "category": "regression",
+  "problem_type": "regression",
+  "task_type": "regression",
+  "metric": "exact_match_all_close",
+  "grader_type": "row_metric",
+  "iterations_per_backbone": 25,
+  "backbones": [
+    "xgboost",
+    "lightgbm",
+    "mlp",
+    "ft_transformer"
+  ],
+  "forbidden_paths": [
+    "verify/all_metadata.json",
+    "verify/ground_truth",
+    "verify/simulated_pred_local",
+    "val_v1",
+    "val_v2"
+  ],
+  "dare_baseline": null,
+  "recon_record": {
+    "id": "muhamedumarjamil-crypto-and-gold-prices-dataset-20152025-reg__v1",
+    "name": "muhamedumarjamil_crypto-and-gold-prices-dataset-20152025_reg (Regression-IF)",
+    "category": "regression",
+    "task_type": "regression",
+    "variant": "v1",
+    "variant_tag": "Regression-IF",
+    "folder": "muhamedumarjamil_crypto-and-gold-prices-dataset-20152025_reg",
+    "question_version": "v1",
+    "metric": "exact_match_all_close",
+    "input_files": [
+      "train_v1.parquet",
+      "val_v1.parquet",
+      "metadata.txt"
+    ],
+    "expected_output": "prediction.csv (columns: row_id (or non-target IDs for ts-v2) + target column(s) from verify/all_metadata.json:question.target)",
+    "available_tools": [
+      "python_executor"
+    ],
+    "instruction_preview": "Please complete the task as described below without asking any follow-up questions or requesting additional information. Proceed under the assumption that all required information is provided. You have access to a training Parquet file named `train_v1.parquet`, which contains a s\u2026",
+    "instruction_full_field": "question_v1",
+    "instruction_source": "https://github.com/Snowflake-Labs/dare-bench/blob/main/data/eval/question_list.json",
+    "source_url": "https://github.com/Snowflake-Labs/dare-bench/tree/main/data/eval/databases/muhamedumarjamil_crypto-and-gold-prices-dataset-20152025_reg",
+    "verify_url_dir": "https://github.com/Snowflake-Labs/dare-bench/tree/main/data/eval/databases/muhamedumarjamil_crypto-and-gold-prices-dataset-20152025_reg/verify",
+    "source_url_dir": "https://github.com/Snowflake-Labs/dare-bench/tree/main/data/eval/databases/muhamedumarjamil_crypto-and-gold-prices-dataset-20152025_reg/source",
+    "forbidden": [
+      "data/eval/databases/muhamedumarjamil_crypto-and-gold-prices-dataset-20152025_reg/verify/all_metadata.json",
+      "data/eval/databases/muhamedumarjamil_crypto-and-gold-prices-dataset-20152025_reg/verify/ground_truth.csv",
+      "data/eval/databases/muhamedumarjamil_crypto-and-gold-prices-dataset-20152025_reg/verify/ground_truth_v1.csv",
+      "data/eval/databases/muhamedumarjamil_crypto-and-gold-prices-dataset-20152025_reg/verify/ground_truth_v2.csv",
+      "data/eval/databases/muhamedumarjamil_crypto-and-gold-prices-dataset-20152025_reg/verify/simulated_pred_local.csv",
+      "huggingface.co/datasets/Snowflake/dare-bench (training split)"
+    ],
+    "n_train_rows": null,
+    "n_val_rows": null,
+    "n_eval_rows": null,
+    "usability_rating": 1.0,
+    "last_updated": "2025-07-24T18:17:09.453Z",
+    "contain_multiple_files": false,
+    "notes": "Benchmark-eval task. Hill-climb on a held-out inner split of val_v1; the verify/* files are the FROZEN test surface \u2014 read ONCE, in framework/final_report.py only.",
+    "slug": "muhamedumarjamil-crypto-and-gold-prices-dataset-20152025-reg__v1"
+  }
+}
